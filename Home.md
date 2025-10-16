@@ -18,7 +18,8 @@ Welcome to the Data-Science/AI-Mauseloecher wiki!
 ***
 
 # Wichtige Termine
-Consulting Möglichkeiten: **11.12. / 18.12. / 08.01. / 15.01. / 22.01 **
+
+Consulting Möglichkeiten: 11.12. / 18.12. / 08.01. / 15.01. / 22.01 
 ! The consultation sessions are not open by default. If you would like to make an appointment for a session, please contact me two days in advance.
 
 Presentation preliminary results: **27.11. / 04.12.**
