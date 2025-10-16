@@ -1,6 +1,6 @@
 Welcome to the Data-Science/AI-Mauseloecher wiki!
 
-## Projektanforderungen
+# Projektanforderungen
 
 **Tabular data – Expected / suggested methods**
 
