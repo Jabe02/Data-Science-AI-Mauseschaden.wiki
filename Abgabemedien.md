@@ -1,0 +1,25 @@
+# Schriftliche Ausarbeitung
+
+1. Motivation of the topic, background and goals of the project worked on (especially: why is this topic/question relevant to solve?)
+2. Which data have you used / gathered?
+3. Description of your approach and, if necessary, adjustments of the approach after feedback in the sprint meetings
+4. Concepts of your group and for your subtasks, please add a discussion on how your concept have been implemented and name possible limitations
+5. Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
+6. Put emphasis on the focus: what did you achieve beyond the minimal viable project?
+7. The last section of the report: write a paragraph with your explicit contribution to the group work (i.e., focus on coding, wiki etc.)
+
+***
+
+# Präsentation
+Each group must submit one single PDF file via moodle no later than February 6, 2026 (23:55)
+* Minimum 15, maximum 20 pages
+* Including…
+> * Title-page with the course, group number, full names of the student including the student-ID (=Matrikelnummer), table of contents (everything on one page!)
+▪ The content (see previous slide)
+• Excluding…
+▪ Declaration (see Studien/Prüfungsordnung) that the work was independently produced by the
+team members and no other sources/aids have been used than stated
+▪ Declaration on the use of generative AI during programming and writing
+▪ References (use correct citations using APA style or MISQ)
+• Pages should have usual margins 2-2,5cm and the text should have at least 11pt in a
+reasonable font (Arial, Times New Roman Aptos, Computer Modern, …)
