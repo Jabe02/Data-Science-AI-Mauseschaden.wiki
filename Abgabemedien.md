@@ -15,7 +15,7 @@ Each group must submit one single PDF file via moodle no later than February 6, 
 * Minimum 15, maximum 20 pages
 * Including…
 > * Title-page with the course, group number, full names of the student including the student-ID (=Matrikelnummer), table of contents (everything on one page!)
-▪ The content (see previous slide)
+> * The content (see previous slide)
 • Excluding…
 ▪ Declaration (see Studien/Prüfungsordnung) that the work was independently produced by the
 team members and no other sources/aids have been used than stated
