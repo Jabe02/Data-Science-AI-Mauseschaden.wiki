@@ -1,4 +1,5 @@
 # 1. Documentation and presentation
+
 * Selection of suitable tools and programming frameworks for the implementation (orientation on exercise parts and recommendations, but not explicitly limited to Python, etc.)
 * Project management to organize all tasks in a systematic manner within the group
 * Meaningful documentation of the results in the form of a written project report (**min. 15, max. 20** pages for “usual” group size, longer series of screenshots and explanations can be organized in an appendix)
